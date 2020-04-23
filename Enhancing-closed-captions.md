@@ -12,7 +12,7 @@ The differences between subtitles and closed caption was until this point still 
 Basically subtitles assume the audience can hear audio, but do need to have the dialogue in text form as well. This is very useful for translations. Closed captions are intended for people who can't hear the audio and therefore need a text description of what they would otherwise be hearing. What's surprising to me is that some closed captions say 'scary background music' while a large part of the intended audience (Where Marie is part of) have no good understanding of what that actually means.
 
 ## Designing sound light-indicators
-### Volume into light-intensity
+### Volume into light intensity
 Every sound translates into light with a given intensity. I noticed that it doesn't makes sense to translate audio volume directly into light volume (higher light intensity when sound is louder). Even when the sound volume is the same, some sounds are more important then others. 
 
 > For example, I have a scene where a character enters his pin code into a pin device to pay for a magazine and cigarettes. The pin device declines the transaction because their are no funds on his account. 
