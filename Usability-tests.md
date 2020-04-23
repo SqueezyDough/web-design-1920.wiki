@@ -101,7 +101,7 @@ The border size is just right.
 The intensity for conversations and sound effects is sometimes too intense when it happens on-screen (lights up full border).
 
 #### Color binding
-Color binding for characters can be a good fit, but right now it's still hard to see who says what. Adding a legend would be too distracting and requires too much attention to keep track of the colors. Colors can be synchronized with the closed captions to limit attention pollution.
+Color binding for characters can be a good fit, but right now it's still hard to see who says what. Adding a legend would be too distracting and requires too much attention to keep track of the colors. Colored closed captions can be synchronized with the indicators to limit attention pollution.
 
 </details
 
