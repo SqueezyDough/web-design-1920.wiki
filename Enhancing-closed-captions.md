@@ -11,4 +11,4 @@ The differences between subtitles and closed caption was until this point still 
 
 Basically subtitles assume the audience can hear audio, but do need to have the dialogue in text form as well. This is very useful for translations. Closed captions are intended for people who can't hear the audio and therefore need a text description of what they would otherwise be hearing. What's surprising to me is that some closed captions say 'scary background music' while a large part of the intended audience (Where Marie is part of) have no good understanding of what that actually means.
 
-## Translating volume
+## Translating sound to light
