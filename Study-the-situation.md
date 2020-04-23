@@ -36,7 +36,7 @@ Marie is an interaction designer who works at the NCRV. Marie was born deaf and 
 * She prefers movies and series that have a great dialogue.
 * She says most deaf people prefer action movies because it is more visually challenging, but she doesn't really likes them as much.
 * Closed captions sometimes describe audio that has no meaning to her.
-* It is sometimes hard to know who is speaking, especially when it happens off screen.
+* It is sometimes hard to know who is speaking, especially when it happens off screen. Marie prefers named closed captions.
 * She hates auto-generated subtitles.
 * She prefers English subtitles because they aren't translated already by someone else and they provide closed captions.
 * She uses closed captions primarily for Films and Series
