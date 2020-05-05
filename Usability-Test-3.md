@@ -9,7 +9,7 @@ Because almost everyone had a video where no real interaction is possible we cou
 When something happens in screen the whole border lights up. When something happens off screen you'll see that on one of the edges.
 
 ### Intensity
-When a sound is louder the intensity is higher too.
+Marie said that the light intensity could also mean something, so when a sound is louder the intensity is (often) higher too. Not always however. I also look at the importance of the sound. Sometimes a sound has the same volume but is more important for the scene, like a pin device rejecting a purchase.
 
 ### Including rithm
 I had to drop the rithmatic CC's due to time constraints, but I still wanted to do something with it. I realised that the light indicator also could display rithm if handled properly. I thought it might be a good idea to combine both the directional sound indiactors and the ritmatic translation of music. When music plays you would simply see that through the indicators and when it comes from a different direction you could also see that.
