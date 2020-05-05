@@ -14,7 +14,7 @@ For this meeting we decided that the interpreters wouldn't share their camera to
 I've tested the following features:
 
 ## Directional sound indicators
-I chose to use sound indicators to show where a sound is coming from.
+I chose to use sound indicators to show where a sound is coming from. The sound reacts on voice.
 
 ### Colors
 #### A static color
@@ -23,4 +23,13 @@ We talked about the use of colors for the sound indicators. I currently use gree
 #### Dynamic colors
 I proposed that it could be nice if each character had there own color and I wanted her thoughts on that. She first said that that could be an interesting addition. It eliminated the current problem that people think it it mysterious or whatever, because it is more explicit that that color is for that character. I then asked her what should happen if a new character would be introduced, wouldn't that be confusing? She agreed and immediately told me to drop this idea.
 
+#### Speed and intensity
+We have also talked about how the lights should behave. Loud sounds should also have brighter intensity. Light could also extract emotion. A light that quickly appears could communicate danger. A light that starts dimmed and then becomes bright could be a difference it voice pitch.
+
 ## Rithmatic closed captions
+Marie told us that sound waves are a bad indication for her because loudness of sound is still abstract. Its better to focus on rithm instead. I wanted to add rithm to the closed captions when a song is playing. I proposed this idea to her. I first though of a dot that reacts on rithm. Marie then talked about it might be better to do it in karaoke style, where you see a small dot to indicate what you need to sing and words can be stretched, like Faaaaame. I liked this idea, but she immediately added I probably would be doing too much. 
+
+### Adding emoji's
+The music in New Kids turbo says something about the characters. It is a more aggressive style of music. I therefore thought it could be nice if an emoji could display the style of music. For instance a cool emoji for hip hop music. Marie didn't like the idea however, because emoji's can mean different things.
+
+## Next week
