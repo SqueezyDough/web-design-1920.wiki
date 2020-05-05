@@ -1,3 +1,6 @@
+## Picking up from last week
+Last week I've met Marie for the first time. She told a lot about herself and I learned a lot about what is problematic with CC's at the moment. I wanted to base my concept on what I heard last week and the answer she gave to Reinier gave me a good starting point.
+
 ## Concept
 Marie said that it sometimes is hard to follow where sound comes from and who is talking. When someone talks off screen Marie can recognize his/her voice like we can. So when she sees the closed caption she doesn't know who said that, unless the name is included in the CC. Also if an explosion happens off screen and everybody starts looking at one direction, Marie doesn't know what has happened unless it is well described in the CC.
 
@@ -11,7 +14,13 @@ For this meeting we decided that the interpreters wouldn't share their camera to
 I've tested the following features:
 
 ## Directional sound indicators
-### Problem
-Marie finds it sometimes difficult to follow who is speaking, especially when it happens off-screen.
+I chose to use sound indicators to show where a sound is coming from.
+
+### Colors
+#### A static color
+We talked about the use of colors for the sound indicators. I currently use green. Marie uses this green for her own personal website and I thought this would make the site more personal. However Marie said that colors can sometimes be interpreted to mean a specific thing. Green could also be seen as mysterious while it doesn't intend to be mysterious. 
+
+#### Dynamic colors
+I proposed that it could be nice if each character had there own color and I wanted her thoughts on that. She first said that that could be an interesting addition. It eliminated the current problem that people think it it mysterious or whatever, because it is more explicit that that color is for that character. I then asked her what should happen if a new character would be introduced, wouldn't that be confusing? She agreed and immediately told me to drop this idea.
 
 ## Rithmatic closed captions
