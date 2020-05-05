@@ -1,6 +1,6 @@
 # Design rationale
 -
--
+- [Enhancing closed captions](https://github.com/SqueezyDough/web-design-1920/wiki/Enhancing-closed-captions)
 
 ## Exclusive design principles
 - [Study the situation](https://github.com/SqueezyDough/web-design-1920/wiki/Study-the-situation)
