@@ -1,3 +1,5 @@
+# Picking up from last week
+
 ## Setup 
 Because almost everyone had a video where no real interaction is possible we could just share our own screen to test our prototype. However I noticed that this severely dropped the frame rate. This could mean that small details could be lost, so I decided to give her the link so she can watch it in her preferred browser, while still sharing my screen so everyone else can watch it, but in lower quality.
 
