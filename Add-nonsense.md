@@ -1,0 +1,1 @@
+This principle challenges you to also include something fun or refreshing to something that would otherwise be strictly functional. I will add something that makes the experience more fun.
