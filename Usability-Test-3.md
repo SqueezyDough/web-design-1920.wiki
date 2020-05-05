@@ -4,6 +4,9 @@ Last week I had a static prototype built with HTML and CSS. I made the decision 
 ## Setup 
 Because almost everyone had a video where no real interaction is possible we could just share our own screen to test our prototype. However I noticed that this severely dropped the frame rate. This could mean that small details could be lost, so I decided to give her the link so she can watch it in her preferred browser, while still sharing my screen so everyone else can watch it, but in lower quality.
 
+## Changes to my concept
+I had to drop the rithmatic CC's due to time constraints, but I still wanted to do something with it. I realised that the light indicator also could display rithm if handled properly. I thought it might be a good idea to combine both the directional sound indiactors and the ritmatic translation of music. When music plays you would simply see that through the indicators and when it comes from a different direction you could also see that.
+
 ## The final test
 ### Sound indicators
 #### Clarity
