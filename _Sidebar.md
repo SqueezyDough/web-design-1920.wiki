@@ -1,4 +1,4 @@
-# Usability and design
+# Design rationale
 -
 -
 
