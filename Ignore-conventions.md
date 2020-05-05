@@ -33,7 +33,9 @@ I have added light effects to the video to indicate sound direction.
 
 I have also added extra CC's to emphasize important sounds.
 
-I have made the lights correspond with the sound volume and impact/importance
+I have made the lights correspond with the sound volume and impact/importance.
+
+I use associations that a deaf person can understand to better describe sounds and music, instead of just telling what I hear.
 
 Conceptually I also added names to the closed captions. These names are also the same color as the light so you now its from the same source.
 
