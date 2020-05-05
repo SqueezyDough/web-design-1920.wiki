@@ -5,10 +5,19 @@ Marie said that it sometimes is hard to follow where sound comes from and who is
 The idea to add a border around the video where you could see where a sound is coming from. I didn't know yet if that sound should also include sound effects. I wanted to use the green/blue dot to react to music. The dot would become bigger or smaller based on the rithm of a track.
 
 ![concept](https://user-images.githubusercontent.com/33430653/81061825-51d03800-8ed5-11ea-839c-0a0c1048a446.png)
+
 This was my first draft created in sketch. I quickly made a prototype in HTML and CSS to know her when a sound is coming from a direction. It didn't have the captions yet.
 
 ## The first session
-Talking to Marie felt like a normal conversation, because the interpreters did a great job translating. I did get a bit distracted because of all the hand gestures though.
+This was the first time we've met Marie, although I have seen her during a talk last year, I have never interacted with a deaf person. We got a quick introduction by Menno and he told us what to expect. Marie uses 2 interpreters. One to translate what I am saying and the other translates what she is saying.
+
+I noticed that talking to Marie is also a bit slower than usual because, first the interpreter needs to translate what I am saying, then Marie is responding and lastly the other interpreter is translating her response before it comes back to me. This wasn't really a problem though. I just had to keep in mind that when I ask a question I have to do so one at a time and wait for her response before I continue.
+
+This also was relevant during the test itself. Marie has only 2 eyes, so when I am showing her something I can't also talk about it in the meantime, because she can only focus on either the screen or the interpreter.
+
+But besides this, talking to Marie felt like a normal conversation, because the interpreters did a great job translating. I did get a bit distracted because of all the hand gestures though.
+
+
 
 ### Different voice pitches can't translate to sign language
 It can, interpreters use mimics and face expressions to add emotions / pitch differences.
