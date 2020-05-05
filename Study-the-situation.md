@@ -32,7 +32,11 @@ Marie doesn't watch podcasts because most of them don't provide a transcript. Ev
 ### Watching movies and series
 Marie prefers movies and series that have a great dialogue. However, most deaf people prefer action movies because it is more visually challenging, but she doesn't really likes them as much.
 
-Closed captions sometimes describe audio that has no meaning to her. It is sometimes hard to know who is speaking, especially when it happens off screen. 
+You can't read emotion from closed captions which makes them very dry to read.
+
+Closed captions sometimes describe audio that has no meaning to her. Audio like 'scary background music' is useless to her because she has never heard music to begin with. 
+
+It is sometimes hard to know who is speaking, especially when it happens off screen. She can't recognize the voice of someone who is speaking off screen and closed captions often don't include the names.
 
 Marie prefers named closed captions and likes closed captions that also use the dialect of the person who is speaking. 
 
