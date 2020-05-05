@@ -44,4 +44,4 @@ The intensity for conversations and sound effects is sometimes too intense when 
 Color binding for characters can be a good fit, but right now it's still hard to see who says what. Adding a legend would be too distracting and requires too much attention to keep track of the colors. Colored closed captions can be synchronized with the indicators to limit cognitive load.
 
 ## My last iteration
-For next week I want to add a switch so Marie can change if she wants to see FX or dialogue sound indicators. I also want to add some text CC's and include fun effects.
+For next week I want to add a switch so Marie can change if she wants to see FX or dialogue sound indicators. I also want to add some text CC's and include fun effects. The colors from the lights should be the same as the CC's when dialogue is turned on.
