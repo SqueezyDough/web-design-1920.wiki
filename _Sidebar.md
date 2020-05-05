@@ -1,5 +1,5 @@
 # Design rationale
-- [User scenarion](https://github.com/SqueezyDough/web-design-1920/wiki/User-scenario)
+- [User scenario](https://github.com/SqueezyDough/web-design-1920/wiki/User-scenario)
 - [Enhancing closed captions](https://github.com/SqueezyDough/web-design-1920/wiki/Enhancing-closed-captions)
 
 ## Exclusive design principles
