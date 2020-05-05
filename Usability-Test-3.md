@@ -5,6 +5,8 @@ Last week I had a static prototype built with HTML and CSS. I made the decision 
 Because almost everyone had a video where no real interaction is possible we could just share our own screen to test our prototype. However I noticed that this severely dropped the frame rate. This could mean that small details could be lost, so I decided to give her the link so she can watch it in her preferred browser, while still sharing my screen so everyone else can watch it, but in lower quality.
 
 ## Changes to my concept
+Based on last weeks test and my personal tests I've changed some things about my concept. 
+
 ### Direction
 When something happens in screen the whole border lights up. When something happens off screen you'll see that on one of the edges.
 
