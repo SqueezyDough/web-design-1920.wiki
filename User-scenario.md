@@ -11,7 +11,7 @@ Marie wants to watch movies or TV shows without missing humor, emotion, context 
 
 She wants to know who is speaking, also when it happens off screen. When an important sound happens of screen she might need to know where it comes from.
 
-For a more detailed list of issues, see []()
+For a more detailed list of issues, see [Study the situation](https://github.com/SqueezyDough/web-design-1920/wiki/Study-the-situation)
 
 #### Reducing cognitive load
 Marie wants to watch the movie without much (visual) disturbance. If she has to focus on other elements like legends or moving dots, or keep a list of what colors mean for example, it takes a lot of cognitive load. 
