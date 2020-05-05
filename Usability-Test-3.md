@@ -18,7 +18,7 @@ I had to drop the rithmatic CC's due to time constraints, but I still wanted to 
 I first tested with just adding 1 sound indicator per sound. So When someone is talking you'll see a light indicator for just a few seconds. But I then remembered that Marie thought it was interesting that there were pauses between sentences in the podcasts. Other testers had some examples about that. I thought it might be interesting if it would instead react to every pitch of sound. This way you can see how someone talks and it also works for displaying rithm.
 
 ### Binding colors
-Marie told me to drop the color binding idea because it could be confusing when introducing new characters. I still wanted to give it one last try though. I now have one color for all side characters (yellow) and the main characters each have their own color. I wanted to ask if a legend would be nice to have.
+Marie told me to drop the color binding idea because it could be confusing when introducing new characters. I still wanted to give it one last try though. I now have one color for all side characters (yellow) and the main characters each have their own color. I've picked yellow for the side characters an white for the FX because both are more neutral colors. Previously Marie said that green is a bit mysterious. I wanted to ask if a legend would be nice to have.
 
 ![ezgif com-optimize](https://user-images.githubusercontent.com/33430653/81072628-b47dff80-8ee6-11ea-97bf-5356db4c7a2e.gif)
 
