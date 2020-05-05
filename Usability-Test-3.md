@@ -45,3 +45,5 @@ Color binding for characters can be a good fit, but right now it's still hard to
 
 ## My last iteration
 For next week I want to add a switch so Marie can change if she wants to see FX or dialogue sound indicators. I also want to add some text CC's and include fun effects. The colors from the lights should be the same as the CC's when dialogue is turned on.
+
+Some of these changes are already implemented! See the [live link](https://web-design-cc.herokuapp.com/) for the end result.
