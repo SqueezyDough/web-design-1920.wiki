@@ -27,5 +27,5 @@ It can, but you should be careful. Emotions are subjective and so interpreted di
 Renier asked a question that could lead to a promising concept. He asked 'What if someone is talking off screen? Can you still make up who is talking?'. I thought it was an excellent question and she also gave an interesting answer. She said that it sometimes is hard to follow who is talking, both on screen and off screen. She obviously can't recognize the voice and so the closed caption should be the solution here, but they often don't include who is talking.
 
 ## Steps for next week
-Next week I want to figure out how I can visualize who is talking . I am thinking of showing light from the direction the sound is playing.
+Next week I want to figure out how I can visualize who is talking . I am thinking of showing light from the direction the sound is playing and let it correspond with the closed captions.
 
