@@ -5,5 +5,5 @@
 - [Add nonesense](https://github.com/SqueezyDough/web-design-1920/wiki/Add-nonsense)
 
 # Usability tests
-[My approach](https://github.com/SqueezyDough/web-design-1920/wiki/My-approach)
-[Usability test 1](https://github.com/SqueezyDough/web-design-1920/wiki/Usability-Test-1)
+- [My approach](https://github.com/SqueezyDough/web-design-1920/wiki/My-approach)
+- [Usability test 1](https://github.com/SqueezyDough/web-design-1920/wiki/Usability-Test-1)
