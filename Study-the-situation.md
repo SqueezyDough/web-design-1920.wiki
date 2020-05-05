@@ -36,6 +36,8 @@ Closed captions sometimes describe audio that has no meaning to her. It is somet
 
 Marie prefers named closed captions and likes closed captions that also use the dialect of the person who is speaking. 
 
-Marie doesn't like auto-generated subtitles. She prefers English subtitles because they aren't translated already by someone else and they provide closed captions.
+Marie doesn't like auto-generated subtitles. They often aren't correct with what is actually said which makes it harder to understand. She prefers English subtitles because they aren't translated already by someone else and they provide closed captions.
+
+It's hard to get a sense of the humor or joke sometimes. Different pitches in voice and sarcasm is usually not translated in the closed captions.
 
 She uses closed captions primarily for Films and Series
