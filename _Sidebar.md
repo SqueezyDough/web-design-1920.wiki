@@ -1,1 +1,1 @@
-Sidebar
+# Exclusive design principles
