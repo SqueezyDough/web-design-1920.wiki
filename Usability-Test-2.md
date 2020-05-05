@@ -8,7 +8,7 @@ The idea to add a border around the video where you could see where a sound is c
 
 ![concept](https://user-images.githubusercontent.com/33430653/81061825-51d03800-8ed5-11ea-839c-0a0c1048a446.png)
 
-This was my first draft created in sketch. I quickly made a prototype in HTML and CSS to know her when a sound is coming from a direction. It didn't have the captions yet.
+This was my first draft created in sketch. I had to quickly make a prototype because Marie had to leave 2 hours earlier. I quickly made it in HTML and CSS to, because I thought if it would actually move the idea comes off better. The lights didn't sync with the video however. I didn't get enough time to fix that. It didn't have the captions yet.
 
 For this meeting we decided that the interpreters wouldn't share their camera to us, because it's only important that we see Marie and not the interpreters.
 I've tested the following features:
