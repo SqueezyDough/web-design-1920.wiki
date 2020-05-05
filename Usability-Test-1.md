@@ -7,10 +7,9 @@ The idea to add a border around the video where you could see where a sound is c
 ![concept](https://user-images.githubusercontent.com/33430653/81061825-51d03800-8ed5-11ea-839c-0a0c1048a446.png)
 This was my first draft created in sketch. I quickly made a prototype in HTML and CSS to know her when a sound is coming from a direction. It didn't have the captions yet.
 
-
+## The first session
 Talking to Marie felt like a normal conversation, because the interpreters did a great job translating. I did get a bit distracted because of all the hand gestures though.
 
-## Testing hypotheses
 ### Different voice pitches can't translate to sign language
 It can, interpreters use mimics and face expressions to add emotions / pitch differences.
 
