@@ -1,4 +1,6 @@
 ## Maries Profile
+If you want to design something you'll have to know that persons personal situation. Here I go in epth about Marie's persona.
+
 This course is about exclusive design, so you just have to design with one person in mind. Now lets's face it, I can't possibly comprehend what it is to be born deaf. Designing for someone who is without a proper study of that person's personal situation will get you a product purely based on assumptions. During my talks with Mary I learned a lot of new things from her I couldn't possible think of myself. For this particular case (Enhancing closed captions for a film) I needed to know the following:
 
 - How, where and when she uses closed captions. What she finds good about it and what she thinks is bad at the moment.
