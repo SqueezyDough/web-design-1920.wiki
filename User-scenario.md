@@ -5,8 +5,9 @@
 ### Context
 Marie uses closed caption with TV shows and films. She's watching on a TV or her laptop.
 
-### Understanding
+### Problem
+#### Understanding
 Marie want to watch movies or TV shows without missing humor, emotion, context or clues. She wants to know who is speaking, also when it happens off screen. When an important sound happens of screen she might need to know where it comes from.
 
-### Reducing cognitive load
+#### Reducing cognitive load
 Marie wants to watch the movie without much (visual) disturbance. If she has to focus on other elements like legends or moving dots, or keep a list of what colors mean for example, it takes a lot of cognitive load. 
