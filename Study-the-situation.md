@@ -1,43 +1,41 @@
 ## Maries Profile
+This course is about exclusive design, so you just have to design with one person in mind. Now lets's face it, I can't possibly comprehend what it is to be born deaf. Designing for someone who is without a proper study of that person's personal situation will get you a product purely based on assumptions. During my talks with Mary I learned a lot of new things from her I couldn't possible think of myself. For this particular case (Enhancing closed captions for a film) I needed to know the following:
+
+- How, where and when she uses closed captions. What she finds good about it and what she thinks is bad at the moment.
+ 
+
+------
+
 ### In short
 Marie is an interaction designer who works at the NCRV. Marie was born deaf and so her mother tongue is Dutch sign language, but she also understands Dutch and English. What was important to understand is that `sound` is an abstract concept for her. She nows what it is, but because she has never heard anything, it's hard to get a precise picture of sound. In video anything that refers to sound doesn't mean much for her. For example, when a movie says `Scary background music` in its closed caption, she has no good understanding of what a scary background music is.
 
 ------
 
 ### Language
-* She was born deaf, so she can't speak any language.
-* Dutch sign language is her mother tongue.
-* She can read both Dutch and English
-* She reads a lot of books in these languages
+Marie was born Deaf. This means she can't `speak` any language. She uses Dutch sign language to communicate with other people. Sign language is a full-fledged language with its own grammar. Although lots of deaf people can't read Dutch or English (well), she actually can. She also reads a lot of books in both Dutch and English.
 
 ------
 
 ### Communication
-* Sign language is a full language that can be used the same way as regular speech.
-* She sees an interpreter as someone who lends her a voice to communicate with people who do not speak sign language.
-* She uses an app that calls an interpreter so she can commicate with her doctor or other institutions.
-* When I am showing something to her she needs to both look at the prototype as to the interpreter when I am speaking. This is very hard to do. It's better to just don't say anything and just ask how she feels about it.
+As I previously mentioned sign language is a full language that can be used the same way as regular speech. Marie sees an interpreter as someone who lends her a voice to communicate with people who do not speak sign language. She can use an app that calls an interpreter so she can communicate with her doctor or other institutions. One thing I noticed during our first call was that when I am showing something to her she needs to both look at the prototype as to the interpreter when I am speaking. This is very hard to do. It's better to just don't say anything and just ask how she feels about it.
 
 ------
 
 ### Devices
-* She uses a PC, iPhone and iPad
-* She own a TV witch Chromecast, but only for just a year
+Marie uses a PC, iPhone and iPad and owns a TV witch Chromecast, but only for just a year.
 
 ### Podcasts
-* She doesn't watch podcasts because they don't provide a transcript.
-* Even when they do provide a transcript she reads it rarely, and only when the subject interests her.
-* She is very unkown about what people say in a podcast and what makes it nice to listen to.
+Marie doesn't watch podcasts because most of them don't provide a transcript. Even when they do provide a transcript she reads it rarely, and only when the subject interests her. She is very unknown about what people say in a podcast and what makes it nice to listen to.
 
 ------
 
 ### Watching movies and series
-* She owns a TV now for just a year.
-* She prefers movies and series that have a great dialogue.
-* She says most deaf people prefer action movies because it is more visually challenging, but she doesn't really likes them as much.
-* Closed captions sometimes describe audio that has no meaning to her.
-* It is sometimes hard to know who is speaking, especially when it happens off screen. Marie prefers named closed captions.
-* She likes closed captions that also use the dialect of the person who is speaking.
-* She hates auto-generated subtitles.
-* She prefers English subtitles because they aren't translated already by someone else and they provide closed captions.
-* She uses closed captions primarily for Films and Series
+Marie prefers movies and series that have a great dialogue. However, most deaf people prefer action movies because it is more visually challenging, but she doesn't really likes them as much.
+
+Closed captions sometimes describe audio that has no meaning to her. It is sometimes hard to know who is speaking, especially when it happens off screen. 
+
+Marie prefers named closed captions and likes closed captions that also use the dialect of the person who is speaking. 
+
+Marie doesn't like auto-generated subtitles. She prefers English subtitles because they aren't translated already by someone else and they provide closed captions.
+
+She uses closed captions primarily for Films and Series
