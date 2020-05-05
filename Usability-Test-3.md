@@ -5,7 +5,24 @@ Last week I had a static prototype built with HTML and CSS. I made the decision 
 Because almost everyone had a video where no real interaction is possible we could just share our own screen to test our prototype. However I noticed that this severely dropped the frame rate. This could mean that small details could be lost, so I decided to give her the link so she can watch it in her preferred browser, while still sharing my screen so everyone else can watch it, but in lower quality.
 
 ## Changes to my concept
+### Direction
+When something happens in screen the whole border lights up. When something happens off screen you'll see that on one of the edges.
+
+### Intensity
+When a sound is louder the intensity is higher too.
+
+### Including rithm
 I had to drop the rithmatic CC's due to time constraints, but I still wanted to do something with it. I realised that the light indicator also could display rithm if handled properly. I thought it might be a good idea to combine both the directional sound indiactors and the ritmatic translation of music. When music plays you would simply see that through the indicators and when it comes from a different direction you could also see that.
+
+### Pick up ever pitch of sound
+I first tested with just adding 1 sound indicator per sound. So When someone is talking you'll see a light indicator for just a few seconds. But I then remembered that Marie thought it was interesting that there were pauses between sentences in the podcasts. Other testers had some examples about that. I thought it might be interesting if it would instead react to every pitch of sound. This way you can see how someone talks and it also works for displaying rithm.
+
+### Binding colors
+Marie told me to drop the color binding idea because it could be confusing when introducing new characters. I still wanted to give it one last try though. I now have one color for all side characters (yellow) and the main characters each have their own color. I wanted to ask if a legend would be nice to have.
+
+![ezgif com-optimize](https://user-images.githubusercontent.com/33430653/81072628-b47dff80-8ee6-11ea-97bf-5356db4c7a2e.gif)
+
+GIF is of pretty bad quality because GH only allows 10MB files. Pay close attention to the bottom. You'll see the light flickering there and sometimes around the screen.
 
 ## The final test
 ### Sound indicators
