@@ -9,7 +9,7 @@ I noticed that talking to Marie is also a bit slower than usual because, first t
 
 This also was relevant during the test itself. Marie has only 2 eyes, so when I am showing her something I can't also talk about it in the meantime, because she can only focus on either the screen or the interpreter.
 
-But besides this, talking to Marie felt like a normal conversation, because the interpreters did a great job translating. I did get a bit distracted because of all the hand gestures though. The results from the personal questions can be found [on this page](https://github.com/SqueezyDough/web-design-1920/wiki/Study-the-situation)
+But besides this, talking to Marie felt like a normal conversation, because the interpreters did a great job translating. I did get a bit distracted because of all the hand gestures though. The results from the personal questions can be found [on this page](https://github.com/SqueezyDough/web-design-1920/wiki/Study-the-situation).
 
 ### Testing my hypotheses
 Because we joined the call as a group we decided to first prepare questions that were about her personally and then give everyone a few questions to ask. I also added some questions I haven't shared with them because they were about my own concept.
