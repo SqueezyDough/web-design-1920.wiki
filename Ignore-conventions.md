@@ -1,4 +1,7 @@
-If you want to design something with one person in mind you might need to avoid conventions you'll find on the web. You can think of menu's or links. They all like quite the same, but they might not be very usable for your persona. In my case closed captions clearly do a poor job of translating emotion, information and clues. Which is interesting because they are designed for deaf people.
+## Why ignore conventions
+If you want to design something with one person in mind you might need to avoid conventions you'll find on the web. You can think of menu's or links. They all like quite the same, but they might not be very usable for your persona. Conventions is an attempt to create a standard for all users, so your app can be used by a wide variety of users. When designing for just one person in mind these conventions might not make any sense for that user and so it is better to ignore it.
+
+In my case closed captions clearly do a poor job of translating emotion, information and clues. Which is interesting because they are designed for deaf people.
 
 ## Use the screen
 Video's usually are played fullscreen. However if you want to add effects and indicators it could be better to make the player smaller and use some of the screen real-estate for your effects.
@@ -24,3 +27,14 @@ Some sounds are important for Marie to follow the story well. It's important the
 You can also play with the duration of an effect. For sudden events or short sounds you can use an animation that quicky fades in and out, to indicate the duration of an event or sounds.
 
 ## How I have ignored conventions
+I'm not using all the screen space for my video. In fact, I leave a border of 16px for the light indicators and I save some space at the bottom for added close captions.
+
+I have added light effects to the video to indicate sound direction.
+
+I have also added extra CC's to emphasize important sounds.
+
+I have made the lights correspond with the sound volume and impact/importance
+
+Conceptually I also added names to the closed captions. These names are also the same color as the light so you now its from the same source.
+
+Conceptually I also shake the screen when you hear a loud engine or a dramatic sound.
