@@ -15,3 +15,7 @@ For a more detailed list of issues, see [Study the situation](https://github.com
 
 #### Reducing cognitive load
 Marie wants to watch the movie without much (visual) disturbance. If she has to focus on other elements like legends or moving dots, or keep a list of what colors mean for example, it takes a lot of cognitive load. 
+
+
+### What-section
+Marie wants to whatch fims and tv-shows without missing any emotion or clues. She want sound descriptions that are understandable for her. She wants to know who is talking, espacially when it happens off-screen
